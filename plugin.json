@@ -1,0 +1,17 @@
+{
+  "name": "uxd-table-crud-bulk-actions-ux",
+  "displayName": "Designing Enterprise Tables with Inline Edits, Bulk Actions, and Undo (Thiết kế bảng dữ liệu doanh nghiệp hỗ trợ sửa trực tiếp, thao tác hàng loạt và hoàn tác)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-table-crud-bulk-actions-ux",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Enterprise Tables with Inline Edits, Bulk Actions, and Undo | Thiết kế bảng dữ liệu doanh nghiệp hỗ trợ sửa trực tiếp, thao tác hàng loạt và hoàn tác - Thiết kế bảng dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-table-crud-bulk-actions-ux (Thiết kế bảng dữ liệu doanh nghiệp hỗ trợ sửa trực tiếp, thao tác hàng loạt và hoàn tác) to my current task",
+    "Validate inputs and checklist for uxd-table-crud-bulk-actions-ux"
+  ]
+}
